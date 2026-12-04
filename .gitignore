@@ -2,3 +2,4 @@
 .venv
 data/voice-data-minist/**
 data/voice-data-minist
+venv

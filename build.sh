@@ -21,6 +21,8 @@ REQUIRED_PACKAGES=(
     "matplotlib"
     "pillow"
     "numpy"
+    "onnx"
+    "tf2onnx"
 )
 
 # -------------------- утилиты --------------------
